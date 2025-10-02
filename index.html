@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TikTok Latest Clips — Netlify</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <meta name="description" content="เว็บแสดงคลิปล่าสุดจาก TikTok ของผู้ใช้ที่คุณเลือก — โฮสต์บน Netlify" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="title">🎬 TikTok Latest Clips</div>
+        <div class="controls">
+          <select id="creatorSelect" class="select" multiple size="3" aria-label="เลือกผู้ใช้ TikTok">
+          </select>
+          <button id="btnLoad" class="button">แสดงคลิปล่าสุด</button>
+          <button id="btnRefresh" class="button secondary">รีเฟรช</button>
+        </div>
+      </div>
+
+      <div id="status"></div>
+
+      <div id="grid" class="grid"></div>
+
+      <p class="footer-note">
+        เคล็ดลับ: กด Ctrl/Command ค้างไว้เพื่อเลือกได้หลายชื่อ • ฝั่งเซิร์ฟเวอร์ใช้ Netlify Functions เพื่อดึงข้อมูลโปรไฟล์
+      </p>
+    </div>
+
+    <script src="https://www.tiktok.com/embed.js" async></script>
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
